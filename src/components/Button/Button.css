@@ -1,0 +1,93 @@
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 13px 26px;
+  border-radius: 50px;
+  border: 1px solid transparent;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  transition: var(--transition);
+  cursor: pointer;
+    transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.button--primary {
+  background: var(--costa-burgundy);
+  color: white;
+}
+
+.button--primary:hover {
+  background: var(--costa-burgundy-dark);
+  transform: translateY(-2px);
+}
+
+.button--secondary {
+  background: var(--costa-cream);
+  color: var(--costa-burgundy);
+}
+
+.button--secondary:hover {
+  background: #EDE3D7;
+}
+
+.button--outline {
+  background: transparent;
+  color: var(--costa-burgundy);
+  border-color: var(--costa-burgundy);
+}
+
+.button--outline:hover {
+  background: var(--costa-burgundy);
+  color: white;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .button {
+    padding: 12px 20px;
+  }
+}
+
+.card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.image-wrapper {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.05);
+}

@@ -1,0 +1,26 @@
+
+:root {
+  --costa-burgundy: #681D32;
+  --costa-burgundy-dark: #4B1424;
+  --costa-burgundy-light: #8A354C;
+
+  --costa-cream: #F7F2EA;
+  --costa-white: #FFFFFF;
+  --costa-light: #F3EFEB;
+
+  --costa-brown: #30251F;
+  --costa-gray: #77716D;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+
+  --container-width: 1280px;
+  --header-height: 84px;
+
+  --border-color: #E8E1DB;
+  --border-radius: 16px;
+  --border-radius-large: 24px;
+
+  --transition: 0.3s ease;
+  --shadow: 0 8px 30px rgba(48, 37, 31, 0.08);
+}

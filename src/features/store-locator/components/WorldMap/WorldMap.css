@@ -1,0 +1,66 @@
+
+.world-map {
+  width: 100%;
+  height: 100%;
+  min-height: 580px;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  position: relative;
+  z-index: 1;
+}
+
+.world-map__container {
+  width: 100%;
+  height: 100%;
+  min-height: 580px;
+  background: var(--costa-cream);
+}
+
+.costa-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.costa-marker {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: var(--costa-burgundy);
+  border: 3px solid white;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+  color: white;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 19px;
+  transition: transform 0.2s ease;
+}
+
+.costa-marker:hover {
+  transform: scale(1.15);
+}
+
+.map-popup {
+  min-width: 180px;
+  font-family: var(--font-body);
+}
+
+.map-popup strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--costa-burgundy);
+  font-size: 14px;
+}
+
+.map-popup p {
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.map-popup span {
+  color: var(--costa-gray);
+  font-size: 11px;
+}

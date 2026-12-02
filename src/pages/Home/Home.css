@@ -1,0 +1,605 @@
+
+/* =========================
+   HOME - HERO
+========================= */
+
+.hero {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--costa-brown);
+  color: white;
+}
+
+.hero__image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(30, 18, 15, 0.85) 0%,
+      rgba(30, 18, 15, 0.5) 48%,
+      rgba(30, 18, 15, 0.05) 100%
+    ),
+    url('/images/home/hero-coffee.jpg') center/cover no-repeat;
+  transform: scale(1.02);
+}
+
+.hero__container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero__content {
+  max-width: 650px;
+  padding: 90px 0;
+}
+
+.hero__eyebrow,
+.eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--costa-burgundy-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero__eyebrow {
+  color: #E9C5CF;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(46px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.08;
+}
+
+.hero h1 span {
+  color: #E9B7C4;
+  font-style: italic;
+}
+
+.hero__content p {
+  max-width: 440px;
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.hero__actions .button--outline {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.hero__actions .button--outline:hover {
+  background: white;
+  color: var(--costa-burgundy);
+}
+
+.hero__scroll {
+  position: absolute;
+  right: 45px;
+  bottom: 35px;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   COFFEE INTRODUCTION
+========================= */
+
+.coffee-section__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 90px;
+}
+
+.coffee-section__image {
+  height: 480px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large);
+}
+
+.coffee-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.coffee-section__image:hover img {
+  transform: scale(1.04);
+}
+
+.coffee-section__content {
+  max-width: 480px;
+}
+
+.coffee-section__content .section-title {
+  margin-bottom: 25px;
+}
+
+.coffee-section__content .section-description {
+  margin-bottom: 30px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu-section {
+  background: var(--costa-cream);
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.section-heading .section-title {
+  margin-top: 5px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  min-width: 0;
+  overflow: hidden;
+  background: white;
+  border-radius: var(--border-radius-large);
+}
+
+.product-card__image {
+  height: 320px;
+  overflow: hidden;
+}
+
+.product-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-card__image img {
+  transform: scale(1.05);
+}
+
+.product-card__content {
+  padding: 28px;
+}
+
+.product-card__content > span {
+  color: var(--costa-burgundy);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.product-card p {
+  margin-bottom: 22px;
+  color: var(--costa-gray);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================
+   STORY
+========================= */
+
+.story-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 500px;
+  background: var(--costa-burgundy);
+  color: white;
+}
+
+.story-section__image {
+  min-width: 0;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.story-section__image img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+}
+
+.story-section__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 70px clamp(35px, 7vw, 100px);
+}
+
+.story-section__content .eyebrow {
+  color: #E9B7C4;
+}
+
+.story-section__content .section-title {
+  margin-bottom: 25px;
+}
+
+.story-section__content p {
+  max-width: 400px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================
+   LOCATIONS
+========================= */
+
+.location-section__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 75px;
+}
+
+.location-section__inner > div:first-child {
+  min-width: 0;
+}
+
+.location-section__inner .section-title {
+  margin-bottom: 20px;
+}
+
+.location-section__inner .section-description {
+  margin-bottom: 30px;
+}
+
+.location-section__image {
+  height: 380px;
+  overflow: hidden;
+  border-radius: var(--border-radius-large);
+}
+
+.location-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================
+   TEXT LINKS
+========================= */
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--costa-burgundy);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.text-link:hover {
+  gap: 15px;
+  color: var(--costa-burgundy-light);
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.hero__actions a,
+.story-section__content a,
+.location-section a {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hero__actions a:hover,
+.story-section__content a:hover,
+.location-section a:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .coffee-section__grid {
+    gap: 40px;
+  }
+
+  .location-section__inner {
+    gap: 40px;
+  }
+
+  .story-section__content {
+    padding: 50px 35px;
+  }
+
+  .product-card__content {
+    padding: 24px;
+  }
+}
+
+/* =========================
+   TABLET / MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 580px;
+  }
+
+  .hero__content {
+    max-width: 550px;
+    padding: 80px 0;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .coffee-section__grid,
+  .location-section__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .coffee-section__image {
+    height: 350px;
+  }
+
+  .coffee-section__content {
+    max-width: 600px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .menu-grid {
+    gap: 22px;
+  }
+
+  .product-card__image {
+    height: 260px;
+  }
+
+  .story-section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .story-section__image {
+    height: 350px;
+    min-height: 350px;
+  }
+
+  .story-section__image img {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .story-section__content {
+    padding: 60px 35px;
+  }
+
+  .location-section__image {
+    height: 340px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 520px) {
+  .hero {
+    min-height: 550px;
+  }
+
+  .hero__image {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(30, 18, 15, 0.82) 0%,
+        rgba(30, 18, 15, 0.55) 100%
+      ),
+      url('/images/home/hero-coffee.jpg') center/cover no-repeat;
+  }
+
+  .hero__content {
+    padding: 70px 0;
+  }
+
+  .hero__eyebrow,
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.7px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 11vw, 54px);
+    line-height: 1.1;
+  }
+
+  .hero__content p {
+    max-width: 340px;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .hero__actions a {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .coffee-section__grid,
+  .location-section__inner {
+    gap: 28px;
+  }
+
+  .coffee-section__image {
+    height: 280px;
+  }
+
+  .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .product-card__image {
+    height: 240px;
+  }
+
+  .product-card__content {
+    padding: 24px;
+  }
+
+  .product-card h3 {
+    font-size: 25px;
+  }
+
+  .story-section__image {
+    height: 280px;
+    min-height: 280px;
+  }
+
+  .story-section__content {
+    padding: 48px 24px;
+  }
+
+  .location-section__image {
+    height: 270px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+  .hero {
+    min-height: 530px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero__content p {
+    font-size: 13px;
+  }
+
+  .product-card__content {
+    padding: 20px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .coffee-section__image {
+    height: 250px;
+  }
+
+  .location-section__image {
+    height: 240px;
+  }
+}
+
+/* =========================
+   IMAGE HOVER ANIMATIONS
+========================= */
+
+.coffee-section__image,
+.product-card__image,
+.story-section__image,
+.location-section__image {
+  overflow: hidden;
+}
+
+.coffee-section__image img,
+.product-card__image img,
+.story-section__image img,
+.location-section__image img {
+  transition: transform 0.65s ease;
+}
+
+.coffee-section__image:hover img,
+.product-card__image:hover img,
+.story-section__image:hover img,
+.location-section__image:hover img {
+  transform: scale(1.045);
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .coffee-section__image img,
+  .product-card__image img,
+  .story-section__image img,
+  .location-section__image img,
+  .hero__actions a,
+  .story-section__content a,
+  .location-section a,
+  .text-link {
+    transition: none;
+  }
+
+  .coffee-section__image:hover img,
+  .product-card__image:hover img,
+  .story-section__image:hover img,
+  .location-section__image:hover img,
+  .hero__actions a:hover,
+  .story-section__content a:hover,
+  .location-section a:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,109 @@
+
+.coffee-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.coffee-intro p {
+  max-width: 500px;
+  font-size: 15px;
+}
+
+.coffee-process {
+  background: var(--costa-cream);
+}
+
+.coffee-process__heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px;
+}
+
+.coffee-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.coffee-step__image {
+  height: 260px;
+  border-radius: var(--border-radius-large);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.coffee-step__image img {
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.coffee-step:hover img {
+  transform: scale(1.05);
+}
+
+.coffee-step > span {
+  color: var(--costa-burgundy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.coffee-step h3 {
+  margin: 10px 0;
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.coffee-step p {
+  color: var(--costa-gray);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.coffee-cta {
+  background: var(--costa-burgundy);
+  color: white;
+  padding: 65px 0;
+}
+
+.coffee-cta__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.coffee-cta .eyebrow {
+  color: #E9B7C4;
+}
+
+.coffee-cta__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .coffee-intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .coffee-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .coffee-step__image {
+    height: 300px;
+  }
+
+  .coffee-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
