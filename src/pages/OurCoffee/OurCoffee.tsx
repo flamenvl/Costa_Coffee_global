@@ -4,25 +4,26 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PageHero from '../../components/PageHero/PageHero';
 import './OurCoffee.css';
+import assetPath from '../../utils/assetPath';
 
 const coffeeSteps = [
   {
     number: '01',
     title: 'The Beans',
     description: 'Discover the coffee beans and the care behind selecting them.',
-    image: '/images/coffee/beans.jpg'
+    image: assetPath('/images/coffee/beans.jpg')
   },
   {
     number: '02',
     title: 'The Roast',
     description: 'Roasting helps develop the aroma, flavour and character of coffee.',
-    image: '/images/coffee/roasting.jpg'
+    image: assetPath('/images/coffee/roasting.jpg')
   },
   {
     number: '03',
     title: 'The Craft',
     description: 'Every cup is prepared with attention to the details.',
-    image: '/images/coffee/barista.jpg'
+    image: assetPath('/images/coffee/barista.jpg')
   }
 ];
 
@@ -34,7 +35,7 @@ function OurCoffee() {
         eyebrow="OUR COFFEE"
         title="A passion in every cup."
         description="Explore the coffee, craftsmanship and inspiration behind every Costa experience."
-        image="/images/coffee/coffee-hero.jpg"
+        image={assetPath('/images/coffee/coffee-hero.jpg')}
       />
 
       <section className="section">

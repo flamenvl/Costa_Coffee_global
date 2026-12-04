@@ -4,13 +4,14 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PageHero from '../../components/PageHero/PageHero';
 import './Offers.css';
+import assetPath from '../../utils/assetPath';
 
 const offers = [
   {
     title: 'Seasonal Inspiration',
     category: 'SEASONAL',
     description: 'Discover coffee ideas and flavours for every season.',
-    image: '/images/offers/seasonal.jpg',
+    image: assetPath('/images/offers/seasonal.jpg'),
     link: '/menu',
     action: 'Explore the Menu'
   },
@@ -18,7 +19,7 @@ const offers = [
     title: 'Your Coffee Moment',
     category: 'COFFEE EXPERIENCE',
     description: 'Find a coffee that makes your everyday moments special.',
-    image: '/images/offers/coffee-moment.jpg',
+    image: assetPath('/images/offers/coffee-moment.jpg'),
     link: '/our-coffee',
     action: 'Discover Our Coffee'
   },
@@ -26,7 +27,7 @@ const offers = [
     title: 'Discover Costa',
     category: 'OUR LOCATIONS',
     description: 'Find your favourite Costa Coffee location.',
-    image: '/images/offers/costa-store.jpg',
+    image: assetPath('/images/offers/costa-store.jpg'),
     link: '/locations',
     action: 'Find a Store'
   }
@@ -40,7 +41,7 @@ function Offers() {
         eyebrow="DISCOVER MORE"
         title="Something special awaits."
         description="Explore seasonal inspiration, coffee experiences and ways to enjoy Costa."
-        image="/images/offers/offers-hero.jpg"
+        image={assetPath('/images/offers/offers-hero.jpg')}
       />
 
       <section className="section">

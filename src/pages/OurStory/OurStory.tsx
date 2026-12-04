@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import PageHero from '../../components/PageHero/PageHero';
 import './OurStory.css';
+import assetPath from '../../utils/assetPath';
 
 const milestones = [
   {
@@ -31,17 +32,17 @@ function OurStory() {
         eyebrow="OUR STORY"
         title="A story brewed with passion."
         description="Discover the people, history and passion behind Costa Coffee."
-        image="/images/story/story-hero.jpg"
+        image={assetPath('/images/story/story-hero.jpg')}
       />
 
       <section className="section">
         <div className="container story-intro">
           <div className="story-intro__image">
             <img
-              src="/images/story/coffee-heritage.jpg"
-              alt="Coffee heritage"
-              loading="lazy"
-            />
+  src={assetPath('/images/story/coffee-heritage.jpg')}
+  alt="Coffee heritage"
+  loading="lazy"
+/>
           </div>
 
           <div className="story-intro__content">
