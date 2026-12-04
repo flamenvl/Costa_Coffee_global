@@ -5,6 +5,8 @@ import { Link } from 'react-router-dom';
 
 import Button from '../../components/Button/Button';
 import Reveal from '../../components/Reveal/Reveal';
+import assetPath from '../../utils/assetPath';
+
 import {
   fadeUp,
   staggerContainer,
@@ -16,13 +18,13 @@ const products = [
   {
     name: 'Signature Latte',
     description: 'Smooth espresso with silky steamed milk.',
-    image: '/images/home/menu-coffee.jpg',
-    category: 'Coffee',
+image: assetPath('/images/home/menu-coffee.jpg'),    
+category: 'Coffee',
   },
   {
     name: 'Freshly Baked',
     description: 'A delicious treat to enjoy with your coffee.',
-    image: '/images/home/menu-food.jpg',
+      image: assetPath('/images/home/menu-food.jpg'),
     category: 'Food',
   },
 ];
@@ -33,7 +35,12 @@ function Home() {
 
       {/* HERO SECTION */}
       <section className="hero">
-        <div className="hero__image" />
+        <div
+  className="hero__image"
+  style={{
+    '--hero-image': `url("${assetPath('/images/home/hero-coffee.jpg')}")`,
+  } as React.CSSProperties}
+/>
 
         <div className="container hero__container">
           <motion.div
@@ -87,7 +94,7 @@ function Home() {
 
             <div className="coffee-section__image">
               <img
-                src="/images/home/our-coffee.jpg"
+                src={assetPath('/images/home/our-coffee.jpg')}
                 alt="Freshly prepared coffee"
                 loading="lazy"
               />
@@ -186,7 +193,7 @@ function Home() {
         <Reveal>
           <div className="story-section__image">
             <img
-              src="/images/home/our-story.jpg"
+              src={assetPath('/images/home/our-story.jpg')}
               alt="Coffee shop experience"
               loading="lazy"
             />
@@ -242,7 +249,7 @@ function Home() {
 
             <div className="location-section__image">
               <img
-                src="/images/home/locations.jpg"
+                src={assetPath('/images/home/locations.jpg')}
                 alt="Costa Coffee shop"
                 loading="lazy"
               />

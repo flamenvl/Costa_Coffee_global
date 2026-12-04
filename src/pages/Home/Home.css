@@ -23,7 +23,7 @@
       rgba(30, 18, 15, 0.5) 48%,
       rgba(30, 18, 15, 0.05) 100%
     ),
-    url('/images/home/hero-coffee.jpg') center/cover no-repeat;
+    var(--hero-image) center/cover no-repeat;
   transform: scale(1.02);
 }
 
