@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import PageHero from '../../components/PageHero/PageHero';
 import './Menu.css';
+import assetPath from '../../utils/assetPath';
 
 const categories = [
   'All',
@@ -18,42 +19,46 @@ const products = [
     name: 'Cappuccino',
     category: 'Coffee',
     description: 'Rich espresso topped with steamed milk and delicate foam.',
-    image: '/images/menu/cappuccino.jpg'
+    image: assetPath('/images/menu/cappuccino.jpg')
   },
   {
     id: 2,
     name: 'Caffè Latte',
     category: 'Coffee',
     description: 'Smooth espresso combined with creamy steamed milk.',
-    image: '/images/menu/latte.jpg'
+    image: assetPath('/images/menu/latte.jpg')
+
   },
   {
     id: 3,
     name: 'Flat White',
     category: 'Coffee',
     description: 'A balanced espresso with velvety microfoam.',
-    image: '/images/menu/flat-white.jpg'
+    image: assetPath('/images/menu/flat-white.jpg')
+
   },
   {
     id: 4,
     name: 'English Breakfast Tea',
     category: 'Tea',
     description: 'A classic black tea with a rich and refreshing taste.',
-    image: '/images/menu/tea.jpg'
+    image: assetPath('/images/menu/tea.jpg')
+
   },
   {
     id: 5,
     name: 'Iced Latte',
     category: 'Cold Drinks',
     description: 'Espresso and chilled milk served over ice.',
-    image: '/images/menu/iced-latte.jpg'
+    image: assetPath('/images/menu/iced-latte.jpg')
+
   },
   {
     id: 6,
     name: 'Fresh Croissant',
     category: 'Food',
     description: 'A buttery pastry, perfect alongside your coffee.',
-    image: '/images/menu/croissant.jpg'
+    image: assetPath('/images/menu/croissant.jpg')
   }
 ];
 
@@ -73,7 +78,7 @@ function Menu() {
         eyebrow="DISCOVER OUR MENU"
         title="Something for every moment."
         description="From your favourite coffee classics to delicious treats, discover something to enjoy."
-        image="/images/menu/menu-hero.jpg"
+        image={assetPath('/images/menu/menu-hero.jpg')}
       />
 
       <section className="section">
